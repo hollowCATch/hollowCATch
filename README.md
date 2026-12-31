@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="./assets/banner.png" alt="Banner" width="100%">
+    <img src="./assets/bannerr.png" alt="Banner" width="100%">
 </p>
 
 <h1 align="center">Olá! Eu sou Pedro Maia</h1>
