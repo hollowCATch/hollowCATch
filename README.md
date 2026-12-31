@@ -10,7 +10,7 @@ Backend Developer • Software Engineering Student
 
 <p align="center">
 Apaixonado por desenvolvimento backend, arquitetura de software e construção de APIs robustas.
-Atualmente estudando Machine Learning e Inteligência Artificial.
+Atualmente estudando Arquitetura Orientada a Serviços com Spring Boot.
 </p>
 
 <p align="right">
@@ -26,8 +26,6 @@ Atualmente estudando Machine Learning e Inteligência Artificial.
 - Desenvolvedor Backend Java
 
 - Entusiasta de Docker e Linux
-
-- Sempre buscando aprender novas tecnologias.
 
 ---
 
@@ -106,67 +104,6 @@ Atualmente estudando Machine Learning e Inteligência Artificial.
 <img src="https://skillicons.dev/icons?i=robloxstudio"/>
 
 </p>
-
----
-
-# Contribuições
-
-<p align="center">
-
-<img
-src="https://github-readme-streak-stats.herokuapp.com/?user=Pedro-Maia-250&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-## Projetos em Destaque
-
-<p align="center">
-
-<a href="https://github.com/Pedro-Maia-250/lunar-CLI">
-<img width="400" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Pedro-Maia-250&repo=lunar-CLI&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/Pedro-Maia-250/LVGR-Backend">
-<img width="400" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Pedro-Maia-250&repo=LVGR-Backend&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/Pedro-Maia-250/SimpleQrCodeGenerator">
-<img width="400" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Pedro-Maia-250&repo=SimpleQrCodeGenerator&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/Pedro-Maia-250/imp-jdbc-hibernate-api">
-<img width="400" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Pedro-Maia-250&repo=imp-jdbc-hibernate-api&theme=tokyonight&hide_border=true"/>
-</a>
-
-</p>
-
----
-
-# Atualmente estudando
-
-- Machine Learning
-
-- Scikit-Learn
-
-- Web-socket
-
-- Spring Security
-
-- Flutter
-
----
-
-# Objetivos
-
-- Tornar-me especialista em desenvolvimento Backend Java.
-  
-- Desenvolver minhas habilidades na aréa da Engenharia de Software.
-  
-- Aprofundar conhecimentos em Machine Learning e IA.
-  
-- Desenvolver sistemas escaláveis e de alta qualidade.
 
 ---
 
